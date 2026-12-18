@@ -1,0 +1,6 @@
+PASS N=100: 50302 vectors, all 5 styles match
+tb100/tb_popcount_100.v:29: $finish called at 50302000 (1ps)
+
+real	0m35.191s
+user	0m34.912s
+sys	0m0.000s

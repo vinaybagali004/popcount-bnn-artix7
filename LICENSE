@@ -1,0 +1,27 @@
+This package is distributed under two licences.
+
+1. Code: gen/, rtl/, rtl_L0/ to rtl_L3/, tb/, tb_L0/ to tb_L3/, scripts/, analysis/, future/, and the scripts in verification/
+
+MIT License
+
+Copyright (c) 2026 Vinayakumar R. Bagali and Anand Gudnavar
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and
+to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of
+the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
+THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+IN THE SOFTWARE.
+
+2. Data and documentation: results/, figures/, docs/, and the logs in verification/
+
+Copyright (c) 2026 Vinayakumar R. Bagali and Anand Gudnavar. Licensed under the Creative Commons Attribution 4.0
+International licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+The Vivado report and log files are tool output and keep their AMD/Xilinx header lines.

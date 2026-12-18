@@ -1,0 +1,7 @@
+build/
+__pycache__/
+*.pyc
+data/
+results/weights/
+.Xil/
+*.jou

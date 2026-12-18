@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite the article and this dataset."
+title: "Exact popcount engines for BNN accelerators on Artix-7: generator, RTL, scripts and raw results"
+version: "1.0.0"
+doi: 10.5281/zenodo.25373242
+url: "https://doi.org/10.5281/zenodo.25373242"
+date-released: "2026-12-17"
+license: [MIT, CC-BY-4.0]
+type: dataset
+authors:
+  - family-names: Bagali
+    given-names: Vinayakumar R.
+    affiliation: "Department of Electronics and Communication Engineering, Jain College of Engineering and Research, Belagavi, India"
+    email: vinaybagali004@gmail.com
+  - family-names: Gudnavar
+    given-names: Anand
+    affiliation: "Department of Computer Science and Engineering (AI and ML), Jain College of Engineering and Research, Belagavi, India"
+keywords: [binary neural network, FPGA, popcount, compressor tree, carry-save adder, Artix-7]
+references:
+  - type: article
+    title: "Exact hybrid carry-save and 4:2 compressor popcount engines for binary neural network accelerators on FPGAs: an evaluation against tool-inferred adder trees"
+    authors:
+      - family-names: Bagali
+        given-names: Vinayakumar R.
+      - family-names: Gudnavar
+        given-names: Anand
+    journal: "Integration, the VLSI Journal"
+    year: 2026
+    status: submitted

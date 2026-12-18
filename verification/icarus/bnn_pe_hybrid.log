@@ -1,0 +1,2 @@
+PASS bnn_pe: 300 random neurons match golden model
+/home/claude/kit_in/kit/tb/tb_bnn_pe.v:29: $finish called at 10800000 (1ps)

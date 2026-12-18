@@ -1,0 +1,29 @@
+{
+  "title": "Exact popcount engines for BNN accelerators on Artix-7: generator, RTL, scripts and raw results",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-12-17",
+  "description": "Generator, Verilog RTL, testbenches, Vivado 2024.2 scripts and the raw utilisation, timing and power reports of 236 implementation runs (experiments E1-E4) comparing five exact popcount styles (tool-inferred, ripple-carry tree, carry-save tree, 4:2-only tree and hybrid CSA-4:2) for N = 16-256 on an AMD Artix-7 xc7a100tcsg324-1, with SAIF-based power at N = 64, functional-verification logs and scripts that rebuild every results table and figure of the associated article.",
+  "creators": [
+    {
+      "name": "Bagali, Vinayakumar R.",
+      "affiliation": "Jain College of Engineering and Research, Belagavi, India"
+    },
+    {
+      "name": "Gudnavar, Anand",
+      "affiliation": "Jain College of Engineering and Research, Belagavi, India"
+    }
+  ],
+  "keywords": [
+    "binary neural network",
+    "FPGA",
+    "popcount",
+    "compressor tree",
+    "carry-save adder",
+    "Artix-7",
+    "low-power design"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "doi": "10.5281/zenodo.25373242"
+}

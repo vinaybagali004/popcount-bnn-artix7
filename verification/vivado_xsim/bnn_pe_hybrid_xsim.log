@@ -1,0 +1,31 @@
+#-----------------------------------------------------------
+# xsim v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Dec 17 20:13:48 2026
+# Process ID         : 22096
+# Current directory  : C:/work/kit/sim_pe
+# Command line       : xsim.exe -mode tcl -source {xsim.dir/pe_sim/xsim_script.tcl}
+# Log file           : C:/work/kit/sim_pe/xsim.log
+# Journal file       : C:/work/kit/sim_pe\xsim.jou
+# Running On         : <host>
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26300
+# Processor Detail   : Intel(R) Core(TM) Ultra 5 225H
+# CPU Frequency      : 3686 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 14
+# Host memory        : 16574 MB
+# Swap memory        : 1073 MB
+# Total Virtual      : 17648 MB
+# Available Virtual  : 4247 MB
+#-----------------------------------------------------------
+source xsim.dir/pe_sim/xsim_script.tcl
+# xsim {pe_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PASS bnn_pe: 300 random neurons match golden model
+$finish called at time : 10800 ns : File "C:/work/kit/tb/tb_bnn_pe.v" Line 29
+exit
+INFO: [Common 17-206] Exiting xsim at Thu Dec 17 20:13:57 2026...

@@ -1,0 +1,6 @@
+PASS N=16: 65586 vectors, all 5 styles match
+/home/claude/kit_in/kit/tb/tb_popcount_16.v:29: $finish called at 65586000 (1ps)
+
+real	0m2.389s
+user	0m2.366s
+sys	0m0.000s

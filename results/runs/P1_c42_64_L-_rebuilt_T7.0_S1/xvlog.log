@@ -1,0 +1,5 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/work/kit/results/runs/P1_c42_64_L-_rebuilt_T7.0_S1/post_route.v" into library work
+INFO: [VRFC 10-311] analyzing module top_c42_64
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/work/kit/results/runs/P1_c42_64_L-_rebuilt_T7.0_S1/tb_power_top_c42_64.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_power_top_c42_64

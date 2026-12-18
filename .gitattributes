@@ -1,0 +1,2 @@
+# keep every file byte-for-byte as archived on Zenodo, so SHA256SUMS stays valid on all systems
+* -text

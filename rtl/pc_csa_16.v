@@ -1,0 +1,38 @@
+module pc_csa_16(input [15:0] x, output [4:0] y);
+  wire s1;
+  wire c2;
+  full_adder  u_fa2(.a(x[0]),.b(x[1]),.cin(x[2]),.sum(s1),.cout(c2));
+  wire s3;
+  wire c4;
+  full_adder  u_fa4(.a(x[3]),.b(x[4]),.cin(x[5]),.sum(s3),.cout(c4));
+  wire s5;
+  wire c6;
+  full_adder  u_fa6(.a(x[6]),.b(x[7]),.cin(x[8]),.sum(s5),.cout(c6));
+  wire s7;
+  wire c8;
+  full_adder  u_fa8(.a(x[9]),.b(x[10]),.cin(x[11]),.sum(s7),.cout(c8));
+  wire s9;
+  wire c10;
+  full_adder  u_fa10(.a(x[12]),.b(x[13]),.cin(x[14]),.sum(s9),.cout(c10));
+  wire s11;
+  wire c12;
+  full_adder  u_fa12(.a(s1),.b(s3),.cin(s5),.sum(s11),.cout(c12));
+  wire s13;
+  wire c14;
+  full_adder  u_fa14(.a(s7),.b(s9),.cin(x[15]),.sum(s13),.cout(c14));
+  wire s15;
+  wire c16;
+  full_adder  u_fa16(.a(c2),.b(c4),.cin(c6),.sum(s15),.cout(c16));
+  wire s17;
+  wire c18;
+  full_adder  u_fa18(.a(c12),.b(c14),.cin(s15),.sum(s17),.cout(c18));
+  wire s19;
+  wire c20;
+  full_adder  u_fa20(.a(s17),.b(c8),.cin(c10),.sum(s19),.cout(c20));
+  wire s21;
+  wire c22;
+  full_adder  u_fa22(.a(c20),.b(c18),.cin(c16),.sum(s21),.cout(c22));
+  wire [4:0] opa = {1'b0,c22,s21,s19,s11};
+  wire [4:0] opb = {1'b0,1'b0,1'b0,1'b0,s13};
+  assign y = opa + opb;   // single carry-propagate adder (maps to CARRY4)
+endmodule
