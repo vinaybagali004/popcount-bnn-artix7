@@ -1,4 +1,4 @@
-# Exact popcount engines for BNN accelerators on Artix-7: generator, RTL, scripts and raw results
+﻿# Exact popcount engines for BNN accelerators on Artix-7: generator, RTL, scripts and raw results
 
 DOI: [10.5281/zenodo.25373242](https://doi.org/10.5281/zenodo.25373242)
 
@@ -6,7 +6,7 @@ Data and code for the article
 
 > V.R. Bagali, A. Gudnavar, *Exact hybrid carry-save and 4:2 compressor popcount engines for binary neural
 > network accelerators on FPGAs: an evaluation against tool-inferred adder trees*, manuscript submitted to
-> Integration, the VLSI Journal (2026).
+> Manuscript under review (2026).
 
 The package contains everything needed to regenerate the five popcount styles, re-run every implementation, and
 rebuild Tables 4–11 and Figs. 5–6 of the article from the raw Vivado reports:

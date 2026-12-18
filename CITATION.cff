@@ -1,4 +1,4 @@
-cff-version: 1.2.0
+﻿cff-version: 1.2.0
 message: "If you use this package, please cite the article and this dataset."
 title: "Exact popcount engines for BNN accelerators on Artix-7: generator, RTL, scripts and raw results"
 version: "1.0.0"
@@ -24,6 +24,5 @@ references:
         given-names: Vinayakumar R.
       - family-names: Gudnavar
         given-names: Anand
-    journal: "Integration, the VLSI Journal"
     year: 2026
     status: submitted
